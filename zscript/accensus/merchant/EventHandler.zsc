@@ -544,6 +544,9 @@ class MerchantHandler : HDCoreEventHandler {
 				Array<string> splitNames;
 				e.name.Split(splitNames, ":");
 
+				// If we don't have a valid event name, quit.
+				if (splitNames.size() <= 1) return;
+
 				name parsedName = splitNames[0];
 				switch (parsedName) {
 					// TODO: Refactor "Buying" into separate Transaction/Trade Workflow
