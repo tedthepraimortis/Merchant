@@ -1,5 +1,9 @@
 [enu default]
 
+// ----------------
+// MERCHANT NAMES
+// ----------------
+
 TAG_MERCHANT                      = "Merchant";
 TAG_HOBO_MERCHANT                 = "Homeless Person";
 TAG_RE4_MERCHANT                  = "Merchant";
@@ -8,6 +12,59 @@ TAG_MORSHU_MERCHANT               = "Morshu";
 TAG_WANDERING_TRADER              = "Wandering Trader";
 TAG_DAINA_MERCHANT                = "Daina";
 TAG_NARI_MERCHANT                 = "Nari";
+
+// ----------------
+// EVENT HANDLER
+// ----------------
+
+HDM_AMTMSG_COLOR0                 = "\c[Gold]";
+HDM_AMTMSG_COLOR1                 = "\c[Green]$";
+HDM_AMTMSG_COLOR2                 = "\c[Green]$";
+HDM_AMTMSG_COLOR3                 = "\c[Green]$";
+HDM_AMTMSG_COLOR4                 = "\c[Green]$";
+HDM_AMTMSG_COLOR5                 = "\c[Green]$";
+HDM_AMTMSG_COLOR6                 = "\c[Green]$";
+HDM_AMTMSG_COLOR7                 = "\c[Gold]";
+HDM_AMTMSG_COLOR8                 = "\c[Red]";
+HDM_AMTMSG_COLOR9                 = "\c[Green]$";
+HDM_AMTMSG_COLOR10                = "\c[Green]$";
+HDM_AMTMSG_COLOR11                = "\c[Green]$";
+HDM_AMTMSG_COLOR12                = "\c[Red]";
+
+HDM_AMTMSG_TEXT0                  = "\c- units of gold have been deposited into your Swiss bank account.";
+HDM_AMTMSG_TEXT1                  = "\c- have been deposited into your account.";
+HDM_AMTMSG_TEXT2                  = "\c- has been transferred to your account.";
+HDM_AMTMSG_TEXT3                  = "\c- was donated from an anonymous source.";
+HDM_AMTMSG_TEXT4                  = "\c- was sent to you via MercPal.";
+HDM_AMTMSG_TEXT5                  = "\c- has materialized itself in your pockets.";
+HDM_AMTMSG_TEXT6                  = "\c- is awaiting your approval in the MercPal app.";
+HDM_AMTMSG_TEXT7                  = "\c- units of gold is awaiting your pickup.";
+HDM_AMTMSG_TEXT8                  = "\c- worth of gems is awaiting your pickup.";
+HDM_AMTMSG_TEXT9                  = "\c- has been sent to your bank account.";
+HDM_AMTMSG_TEXT10                 = "\c- has been donated to your Correspondent donation platform.";
+HDM_AMTMSG_TEXT11                 = "\c- was added to your yearly bonus, effective immediately.";
+HDM_AMTMSG_TEXT12                 = "\c- gems have materialized itself in your pockets.";
+
+HDM_BOUNTYTARGET_KILL             = "\c[Red]!!! BOUNTY TARGET EXECUTED !!!\c-\n";
+
+HDM_ABANDONED_SEAT                = "Abandoned seat.";
+
+HDM_NO_7MM                        = "You don't have enough 7.76mm ammo.";
+
+HDM_SLOTMACHINE_TAG               = "Slot Machine";
+
+HDM_CHEATER                       = "\c[Red]Fuck off! Store's closed, cheater!";
+
+// ----------------
+// ITEMS
+// ----------------
+
+HDM_TIBERIUM_PICKUP               = "Picked up a chunk of Tiberium worth ";
+HDM_TIBERIUM_BLUE                 = "\c[Blue]$";
+HDM_TIBERIUM_GREEN                = "\c[Green]$";
+HDM_TIBERIUM_END                  = "\c-.";
+HDM_TIBERIUM_TAG                  = "Chunk of Tiberium";
+HDM_TIBERIUMD_TAG                 = "Tiberium deposit";
 
 TAG_BUX                           = "Mercenary Bucks";
 PICKUP_BUX                        = "You got some paper currency.";
@@ -20,7 +77,6 @@ PICKUP_GEM                        = "You got a demonic gemstone.";
 
 TAG_WALLET                        = "Wallet";
 PICKUP_WALLET                     = "Picked up a wallet!  Don't spend it all in one place!";
-
 
 // ----------------
 // WEAPONS

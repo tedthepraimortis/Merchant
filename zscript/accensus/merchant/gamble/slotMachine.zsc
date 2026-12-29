@@ -167,7 +167,7 @@ class MerchantSlotMachine : Actor
 			int amt = CVar.GetCVar('hdm_slots_bet', user.player).GetInt();
 			if (!user.CheckInventory('SevenMilAmmo', amt))
 			{
-				user.A_Log("You don't have enough 7.76mm ammo.", true);
+				user.A_Log(Stringtable.Localize("$HDM_NO_7MM"), true);
 				return false;
 			}
 			A_StartSound("misc/casing", 6);
@@ -203,6 +203,7 @@ class MerchantSlotMachine : Actor
 		Height 50;
 		+SOLID
 		+SLIDESONWALLS
+		Tag "$HDM_SLOTMACHINE_TAG"
 	}
 
 	States

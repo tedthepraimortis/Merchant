@@ -227,6 +227,7 @@ class TiberiumCrystal : Actor
 		//+hdmobbase.headless
 		Scale 0.5;
 		StencilColor "66FF44";
+		Tag "$HDM_TIBERIUMD_TAG";
 	}
 
 	States
@@ -281,7 +282,7 @@ class TiberiumChunk : HDUPK
 		HDCore.GiveToPlayers('MercenaryBucks', Amount);
 
 		picktarget.A_StartSound(pickupsound, 5);
-		HDPickup.LogPickupMessage(picktarget, "Picked up a chunk of Tiberium worth "..(IsBlue ? "\c[Blue]" : "\c[Green]").."$"..Amount.."\c-.");
+		HDPickup.LogPickupMessage(picktarget, Stringtable.Localize("$HDM_TIBERIUM_PICKUP")..(IsBlue ? Stringtable.Localize("$HDM_TIBERIUM_BLUE") : Stringtable.Localize("$HDM_TIBERIUM_GREEN")..Amount..Stringtable.Localize("$HDM_TIBERIUM_END")));
 		
 		bool hasRadsuit = picktarget.FindInventory('WornRadsuit') != null;
 		if(hdm_tiberium_pdamage)picktarget.DamageMobj(self, self, int(max(3, frandom(Amount * 0.1, Amount * 0.25) / (hasRadsuit ? 6 : 1))), 'Tiberium', DMG_NO_FACTOR | DMG_NO_ARMOR);
@@ -320,6 +321,7 @@ class TiberiumChunk : HDUPK
 		Scale 0.4;
 		StencilColor "66FF44";
 		BounceSound "Tiberium/Bounce";
+		Tag "$HDM_TIBERIUM_TAG";
 	}
 
 	States

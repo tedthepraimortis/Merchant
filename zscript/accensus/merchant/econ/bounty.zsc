@@ -316,12 +316,26 @@ class BountyThinker : Thinker {
 			//Console.PrintF("Bounty: "..GetBounty());
 
 			// TODO: Define random deposit string format registry?
-			string amtMsg = "\c[Green]$"..amt.."\c- have been deposited into your account.";
-			if (!random(0, 12)) {
-				amtMsg = "\c[Gold]"..amt.."\c- golds have been deposited into your Swiss bank account.";
+			// Kinda done :3 - [Tavi]
+			string amtMsg = "You shouldn't see this! - [Tavi]";
+			switch (random(0, 12))
+            {
+			    case 0: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR0")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT0");   break;
+			    case 1: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR1")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT1");   break;
+			    case 2: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR2")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT2");   break;
+			    case 3: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR3")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT3");   break;
+			    case 4: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR4")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT4");   break;
+			    case 5: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR5")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT5");   break;
+			    case 6: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR6")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT6");   break;
+			    case 7: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR7")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT7");   break;
+			    case 8: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR8")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT8");   break;
+			    case 9: amtMsg  = Stringtable.Localize("$HDM_AMTMSG_COLOR9")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT9");   break;
+			    case 10: amtMsg = Stringtable.Localize("$HDM_AMTMSG_COLOR10")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT10"); break;
+			    case 11: amtMsg = Stringtable.Localize("$HDM_AMTMSG_COLOR11")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT11"); break;
+			    case 12: amtMsg = Stringtable.Localize("$HDM_AMTMSG_COLOR12")..amt..Stringtable.Localize("$HDM_AMTMSG_TEXT12"); break;
 			}
 
-			Target.A_Log("\c[Red]!!! BOUNTY TARGET EXECUTED !!!\c-\n"..amtMsg);
+			Target.A_Log(Stringtable.Localize("$HDM_BOUNTYTARGET_KILL")..amtMsg);
 
 			Destroy();
 			return;

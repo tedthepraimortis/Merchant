@@ -37,13 +37,13 @@ class PokerPlayerInfo
 	{
 		if (!Player)
 		{
-			return "Abandoned seat";
+			return Stringtable.Localize("$HDM_ABANDONED_SEAT");
 		}
 		if (Player is 'PlayerPawn')
 		{
-			return PlayerPawn(Player).player.GetUserName().."\c-";
+			return PlayerPawn(Player).player.GetUserName()..Stringtable.Localize("$HDM_TIBERIUM_END");
 		}
-		return Player.GetTag().."\c-";
+		return Player.GetTag()..Stringtable.Localize("$HDM_TIBERIUM_END");
 	}
 
 	// [Ace] Ensure that the array's size is ALWAYS five. If it's not five, something is fucked.

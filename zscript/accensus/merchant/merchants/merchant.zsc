@@ -93,7 +93,7 @@ class HDMerchant : Actor {
 
 		// If the merchant is currently pissed off, quit.
 		if (Pissed) {
-			plr.A_Print("\c[Red]Fuck off! Store's closed, cheater!");
+			plr.A_Print(Stringtable.Localize("$HDM_CHEATER"));
 			return false;
 		}
 
