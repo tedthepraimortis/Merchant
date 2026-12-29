@@ -29,6 +29,15 @@ user   int   hdm_cardback                   = 0;
 server float hdm_nonbounty_dropratio        = 0.1;
 server bool  hdm_nonbounty_directdeposit    = false;
 
+server float hdm_btiberium_damfmult         = 1.5;
+server float hdm_tiberium_damfmult          = 1;
+server bool  hdm_tiberium_rdamage           = true;
+server bool  hdm_tiberium_pdamage           = true;
+server bool  hdm_tiberium_radsuitreq        = true;
+server bool  hdm_tiberium_nerfdmg           = true;
+server int   hdm_tiberium_bluemaxrate       = 6;
+server int   hdm_bounty_count               = 1;
+
 // -------------------
 // Store Item Filters
 // -------------------

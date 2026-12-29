@@ -730,7 +730,7 @@ class MerchantHandler : HDCoreEventHandler {
 
 		if (e.IsReopen) return;
 
-		MoneyMode = hdm_moneymode == 3 ? random(0, 1) : hdm_moneymode;
+		MoneyMode = hdm_moneymode == 4 ? random(0, 3) : hdm_moneymode;
 		
 		// Initialize the stores for this map
 		for (int i = 0; i < Stores.Size(); ++i) InitStore(Stores[i].type);
@@ -812,7 +812,7 @@ class MerchantHandler : HDCoreEventHandler {
 		// ------------------------------------------------------------------------------------------------------------------------
 
 		// [Ace] Spawn the crystals first, and only then bother with the merchants.
-		if (MoneyMode == 0 || MoneyMode == 2) {
+		if (MoneyMode == 0 || MoneyMode == 2 || MoneyMode == 3) {
 
 			for (int i = secretSectors.Size() - 1; i >= 0; --i) {
 				if (hdm_debug || HDCore.GetRandomInt(1, 100, hdc_random_mode) <= HDCore.GetscaledChanceInt(5, 40, acl_spawnscale_min, acl_spawnscale_max)) {
@@ -939,8 +939,8 @@ class MerchantHandler : HDCoreEventHandler {
 		if (GameInProgress) PokerTick();
 
 		// Initialize Bounty Target(s) Selection
-		if (level.mapTime == hdc_prespawn_threshold && (MoneyMode == 1 || (MoneyMode == 2 && !SpawnedTiberium))) {
-			int count = 1;
+		if (level.mapTime == hdc_prespawn_threshold && (MoneyMode == 1 || (MoneyMode == 2 && !SpawnedTiberium) || MoneyMode == 3)) {
+			int count = hdm_bounty_count;
 			for (int i = 0; i < 2; ++i) {
 
 				if (random() <= HDCore.GetscaledChanceInt(0, 64, 5, 15 + (5 * i))) {

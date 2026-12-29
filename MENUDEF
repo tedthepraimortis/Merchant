@@ -744,8 +744,9 @@ OptionValue "MoneyMode"
 	0, "Tiberium"
 	1, "Bounty"
 	2, "Tiberium & Bounty (if no Tiberium spawns)"
-	3, "Random"
-	4, "Neither"
+	3, "Tiberium & Bounty (simultaneously)"
+	4, "Random"
+	5, "Neither"
 }
 
 AddOptionMenu "OptionsMenu"
