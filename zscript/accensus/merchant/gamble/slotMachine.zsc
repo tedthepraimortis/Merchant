@@ -203,7 +203,7 @@ class MerchantSlotMachine : Actor
 		Height 50;
 		+SOLID
 		+SLIDESONWALLS
-		Tag "$HDM_SLOTMACHINE_TAG"
+		Tag "$HDM_SLOTMACHINE_TAG";
 	}
 
 	States
